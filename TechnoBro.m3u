@@ -1,70 +1,70 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG_NOARCH,http://epg.iptvcinema.ru/epg.gz"
 #EXTINF:-1 tvg-id="pervy"tvg-logo="https://epg.iptvx.one/picons/pervy.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Первый канал HD
-http://gomanq85.russtv.net/iptv/M5CQGNWXRM2FGNDGP6NWXW7H/204/index.m3u8
+https://edge02.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd?e=1794637028
 
-#EXTINF:-1 tvg-id="rossia1"tvg-logo="https://epg.iptvx.one/picons/rossia1.png"group-title="Общероссийские 🇷🇺":http-user-agent="Dalvik/2.1.0",Россия 1 HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#EXTINF:-1 tvg-id="rossia1"tvg-logo="https://epg.iptvx.one/picons/rossia1.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Россия 1 HD
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
 
-#EXTINF:-1 tvg-id=""tvg-logo=""group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0",Матч! HD
+#EXTINF:-1 tvg-id="match-tv"tvg-logo="https://epg.iptvx.one/picons/match-tv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Матч! HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=CmhUcaqWUq-CRnkL5XrmGw&e=2072697326&scheme=https
 
-#EXTINF:-1 tvg-id="ntv"tvg-logo=""group-title="Общероссийские 🇷🇺":http-user-agent="Dalvik/2.1.0",НТВ HD
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://cdn.ntv.ru/ntv0/playlist.m3u8
-
-#EXTINF:-1 tvg-id="5kanal-ru"tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Пятый Канал HD
+#EXTINF:-1 tvg-id="ntv"tvg-logo="https://epg.iptvx.one/picons/ntv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",НТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
-     https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NjAxODY5MSwiaHdpZCI6IjBlYzJiMjcxYTA2MzUwY2UzZjI5ZWEzMzdiZmNjZmVmMTZjMmU2ZTI2MjYxNTVmYWFiNjk0YTEyM2M1YmE5MmUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1NDEzODkxLCJzZXNzaW9uX2lkIjoiYmIwZGViODJiODdiMWY1YTU3ZmQ4MDQ2MjZhNmFhMTAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.zUgINWD0UW02gm0CCCmP12U9cavSKDcqyMlObLa8VTw
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=ni9QQuZPK0yQpEhVSfRIfQ&e=2095344094&scheme=https
 
-#EXTINF:-1 tvg-id="kultura"tvg-logo="https://epg.iptvx.one/picons/kultura.png"group-title="Общероссийские 🇷🇺":http-user-agent="Dalvik/2.1.0",Россия К HD
+#EXTINF:-1 tvg-id="5kanal-ru"tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Пятый Канал HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
+     https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5Njc5ODUwNiwiaHdpZCI6IjY3M2YxZjkzNDUxMTNjZmY0ZDVkMDlkYjM0NDE4Mzg3ZWRjNjkxNTc2NDFmOTFmZGVmYzg0NWNkYjFiNzllZjAiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MTkzNzA2LCJzZXNzaW9uX2lkIjoiZGM3Yjk3Nzc0NmU2ZjRmOWE3ODdiZGZlMDQwYzE3NmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.jR5ryqgX-9i2yI0yZWBr-MsnwuBYrFhxY88h1aiNEAE
+
+#EXTINF:-1 tvg-id="kultura"tvg-logo="https://epg.iptvx.one/picons/kultura.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Россия К HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="rossia-24"tvg-logo="https://epg.iptvx.one/picons/rossia-24.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Россия 24 HD
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 
-#EXTINF:-1 tvg-id=""tvg-logo="https://epg.iptvx.one/picons/karusel.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Карусель HD
-http://f8c3fe93.ottrast.com/iptv/6LBCULN2DG3V85PGS2DVH3GF/20012/index.m3u8
+#EXTINF:-1 tvg-id="karusel"tvg-logo="https://epg.iptvx.one/picons/karusel.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Карусель HD
+http://ftcxowga.zyntras.top/iptv/SE9VMG6FX63VRG/20012/index.m3u8
 
-#EXTINF:-1 tvg-id="otr"tvg-logo="https://epg.iptvx.one/picons/otr.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36",ОТР HD
-https://bl.webcaster.pro/media/start/free_143c81555f248467f5d24782e6c03eb2/5_2972636396/d7575dee5fd1dd382ffdf0b70cb751eb/1795453590.m3u8?sr=65&seek=1795406400&uid=C4W2NQPA-Q8QV-XM4J-7GG2-7SJ2GKJ4NQ2T&ref=https%3A%2F%2Fotr-online.ru%2F&
+#EXTINF:-1 tvg-id="otr"tvg-logo="https://epg.iptvx.one/picons/otr.png"group-title="Общероссийские 🇷🇺":http-user-agent="	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36",ОТР HD
+#EXTVLCOPT:http-user-agent=	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
+https://bl.webcaster.pro/media/playlist/free_82773508cf55050df7ff348f1630f1e4/5_2972636396/720p/f516ee19504923fa161d0a2546d4e09f/1796236387.m3u8?sr=65&seek=1796189400&uid=SZTET7VW-NZDT-FO3L-QIEC-PLDS5D0M9MTG&ref=https%3A%2F%2Fotr-online.ru%2F
 
 #EXTINF:-1 tvg-id="tvcentr"tvg-logo="https://epg.iptvx.one/picons/tvcentr.png"group-title="Общероссийские 🇷🇺":http-user-agent="",ТВЦ HD
 http://epvzzr4d.ottclub.xyz/iptv/Q5STBM8EKGPQMU/19222/index.m3u8
 
-#EXTINF:-1 tvg-id="rentv"tvg-logo="https://epg.iptvx.one/picons/rentv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Рен ТВ HD
-   https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NTYyMzM0MiwiaHdpZCI6ImZmNzRjNDZhNTUyNmNiNTBjMGY1M2EyNzYyNWZmZjkyNDAxYjBkZGI5MGMwODRkY2NmNmI3ZWU5NzdlZTM2MGUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1MDE4NTQyLCJzZXNzaW9uX2lkIjoiZTRkN2QyNTQyNTdlMWJkYmFjYWE1MTVlNWFlZmQ3NmMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.WhmorOSo2RlXhpbjLfbdR8ydR_53Svfk6WhL4wK-1wo
+#EXTINF:-1 tvg-id="rentv"tvg-logo="https://epg.iptvx.one/picons/rentv.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Рен ТВ HD
+	https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5Njc5OTU2NCwiaHdpZCI6IjY3M2YxZjkzNDUxMTNjZmY0ZDVkMDlkYjM0NDE4Mzg3ZWRjNjkxNTc2NDFmOTFmZGVmYzg0NWNkYjFiNzllZjAiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MTk0NzY0LCJzZXNzaW9uX2lkIjoiMTZmY2FmMDZmOGI4OTE4Yzk2ODZhNmE2MmQxNDQ1OTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.D6RwtE8dnF12aNhVr7L4HMNywvlS_yzdCjng9PcsfxE
 
 #EXTINF:-1 tvg-id="spas"tvg-logo="https://epg.iptvx.one/picons/spas.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Спас
 https://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="sts"tvg-logo="https://epg.iptvx.one/picons/sts.png"group-title="Общероссийские 🇷🇺":http-user-agent="",СТС HD
- https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=STS_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NjM2MjMxNSwiaHdpZCI6IjA0YTNjZDkwYmZiMzRmMDY1ODgzM2ZiY2Q1OGQxODVjZjBjN2M3OGRjMjEwODNjODA3YWM3NzMzN2JiNDYxNDEiLCJsYXN0X3JlcV9kYXRlIjoxNzk1NzU3NTE1LCJzZXNzaW9uX2lkIjoiZTgzOTI0YWQwNmM3YmY4ZDk3Mjg1MTUyZTJkMTY2N2MiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.pF0csxjp7LOwE63mD6Ag55dMS0gfazaJbK9YGdDAwiI
+#EXTINF:-1 tvg-id="sts"tvg-logo="https://epg.iptvx.one/picons/sts.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",СТС HD
+    https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=STS_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NjM2MjMxNSwiaHdpZCI6IjA0YTNjZDkwYmZiMzRmMDY1ODgzM2ZiY2Q1OGQxODVjZjBjN2M3OGRjMjEwODNjODA3YWM3NzMzN2JiNDYxNDEiLCJsYXN0X3JlcV9kYXRlIjoxNzk1NzU3NTE1LCJzZXNzaW9uX2lkIjoiZTgzOTI0YWQwNmM3YmY4ZDk3Mjg1MTUyZTJkMTY2N2MiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.pF0csxjp7LOwE63mD6Ag55dMS0gfazaJbK9YGdDAwiI
 
 #EXTINF:-1 tvg-id="domashny"tvg-logo="https://epg.iptvx.one/picons/domashny.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Домашний HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
     https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=domashny.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NjAxOTM2NiwiaHdpZCI6IjBlYzJiMjcxYTA2MzUwY2UzZjI5ZWEzMzdiZmNjZmVmMTZjMmU2ZTI2MjYxNTVmYWFiNjk0YTEyM2M1YmE5MmUiLCJsYXN0X3JlcV9kYXRlIjoxNzk1NDE0NTY2LCJzZXNzaW9uX2lkIjoiZTQyNDQzNWViODgyNjdmMzUyMDZiODgzMDU4MTQwYjciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.B3B8rJ3kU-JsrVKHAScIzSBS5F9cQnR8R27AXctUjEA
 
-#EXTINF:-1 tvg-id="tv3-ru"tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0",ТВ3 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=K62NzbjPvyFkKZT3VKKRXg&e=2067257508&scheme=https
+#EXTINF:-1 tvg-id="tv3-ru"tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="",ТВ3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=OHntkAUZCTJh1S3aeXdsrg&e=2095411685&scheme=https
 
-#EXTINF:-1 tvg-id="piatnica"tvg-logo="https://epg.iptvx.one/picons/piatnica.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0",Пятница! HD
+#EXTINF:-1 tvg-id="piatnica"tvg-logo="https://epg.iptvx.one/picons/piatnica.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Пятница! HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=Qf6-Va2bedvpw_TCtQgjSA&e=2067257507&scheme=https
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=3Ol1xQreJxR6jic0k811mw&e=2095410754&scheme=https
 
-#EXTINF:-1 tvg-id="zvezda"tvg-logo="https://epg.iptvx.one/picons/zvezda.png"group-title="Общероссийские 🇷🇺":http-user-agent="Dalvik/2.1.0",Звезда HD
+#EXTINF:-1 tvg-id="zvezda"tvg-logo="https://epg.iptvx.one/picons/zvezda.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Звезда HD
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 
 #EXTINF:-1 tvg-id="mir"tvg-logo="https://epg.iptvx.one/picons/mir.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Мир HD
-https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=Afn2RX2w7I0iDCUPFMl7aw&e=2072697282&scheme=https
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=ceb47544f8d5cb4dd083338710e69ccd
 
-#EXTINF:-1 tvg-id="tnt"tvg-logo="https://epg.iptvx.one/picons/tnt.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0",ТНТ HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=dRIbLei1sbE27lfmuqi1Hw&e=2066303667&scheme=https
+#EXTINF:-1 tvg-id="tnt"tvg-logo="https://epg.iptvx.one/picons/tnt.png"group-title="Общероссийские 🇷🇺":http-user-agent="",ТНТ HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=2VBSAtVNO5OcRjhqK6h82Q&e=2095344957&scheme=https
 
-#EXTINF:-1 tvg-id="muztv"tvg-logo="https://epg.iptvx.one/picons/muztv.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0",Муз-ТВ HD
+#EXTINF:-1 tvg-id="muztv"tvg-logo="https://epg.iptvx.one/picons/muztv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Муз-ТВ HD
 https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=i8rx-rtZDCKRPBfSbb8_Nw&e=2067257538&scheme=https
 
 #EXTINF:-1 tvg-id="12-omsk"tvg-logo=""group-title="Региональные 🌍":http-user-agent="Mozilla 5.0",12 канал HD
@@ -237,8 +237,9 @@ https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w1
 
 #EXTINF:-1 tvg-id="nostalgia"tvg-logo="http://epg.one/img/783.png"group-title="Пакет «СССР» ☭":http-user-agent="",Ностальгия
 http://176.118.197.101/Nostalgiya/index.m3u8
-#EXTINF:-1 tvg-id="gosfilmofond-mv"tvg-logo="https://epg.iptvx.one/picons/gosfilmofond-mv.png"group-title="Пакет «СССР» ☭":http-user-agent="",ГосФильмоФонд HD
-http://1ef06edc.melpakomn.ru/iptv/A8N8ZD7PMKX8L2/31929/index.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-gorkogo"tvg-logo="https://epg.iptvx.one/picons/smotrim-100-gorkogo.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Смотрим 100% Горького
+https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8
+
 #EXTINF:-1 tvg-id="smotrim-100-klassika"tvg-logo="https://epg.iptvx.one/picons/smotrim-100-klassika.png"group-title="Пакет «СССР» ☭":http-user-agent="",Смотрим 100% Классика
 https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
 #EXTINF:-1 tvg-id="mosfilm"tvg-logo="http://epg.one/img/3357.png"group-title="Пакет «СССР» ☭":http-user-agent="",Мосфильм. Золотая коллекция HD
