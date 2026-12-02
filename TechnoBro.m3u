@@ -15,7 +15,7 @@ https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=ni
 
 #EXTINF:-1 tvg-id="5kanal-ru"tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Пятый Канал HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
-     https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5Njc5ODUwNiwiaHdpZCI6IjY3M2YxZjkzNDUxMTNjZmY0ZDVkMDlkYjM0NDE4Mzg3ZWRjNjkxNTc2NDFmOTFmZGVmYzg0NWNkYjFiNzllZjAiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MTkzNzA2LCJzZXNzaW9uX2lkIjoiZGM3Yjk3Nzc0NmU2ZjRmOWE3ODdiZGZlMDQwYzE3NmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.jR5ryqgX-9i2yI0yZWBr-MsnwuBYrFhxY88h1aiNEAE
+https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NjgwMDY2MSwiaHdpZCI6IjY3M2YxZjkzNDUxMTNjZmY0ZDVkMDlkYjM0NDE4Mzg3ZWRjNjkxNTc2NDFmOTFmZGVmYzg0NWNkYjFiNzllZjAiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MTk1ODYxLCJzZXNzaW9uX2lkIjoiNzFmNDgwM2Y3NzQ4ZDEwZmQ1ZWNmNzViZjMzY2VjNzkiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.X_U4yfKrurXbb0m7OpB57UWxAWH2b3jQIaLP6FK-oTI
 
 #EXTINF:-1 tvg-id="kultura"tvg-logo="https://epg.iptvx.one/picons/kultura.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Россия К HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
