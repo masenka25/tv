@@ -30,9 +30,9 @@ http://ftcxowga.zyntras.top/iptv/SE9VMG6FX63VRG/20012/index.m3u8
 #EXTVLCOPT:http-user-agent=	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
 https://bl.webcaster.pro/media/start/free_82773508cf55050df7ff348f1630f1e4/5_2972636396/548d49902c30e0fe636de1c75f251aac/1796331545.m3u8?sr=65&seek=1796284200&uid=TTPWRO54-VLZT-QC3N-LVWB-HDBLXTNIHLP7&ref=https%3A%2F%2Fotr-online.ru%2F&
 
-#EXTINF:-1 tvg-id="tvcentr"tvg-logo="https://epg.iptvx.one/picons/tvcentr.png"group-title="Общероссийские 🇷🇺":http-user-agent="",ТВЦ HD
-http://epvzzr4d.ottclub.xyz/iptv/Q5STBM8EKGPQMU/19222/index.m3u8
-
+#EXTINF:-1 tvg-id="tvcentr"tvg-logo="https://epg.iptvx.one/picons/tvcentr.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",ТВЦ HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
+https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=TV_Center_HD.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5Njg5MzUwMSwiaHdpZCI6IjQ4ZDczMmJlZjJhMDYyYTMxOTRjZWE0MTgzNWFkOGVkODkxZWYxYTcwMDkwMzBlNzYwYWNjNjdiZjA2ZjcyNjEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2Mjg4NzAxLCJzZXNzaW9uX2lkIjoiOGE2ZDY5MTBhODk0OTMwNmQ5ZTk2ZjFiZDQ0NDQzMTciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.RJy2Vi_BCyzu2Bu3uoN8uIEIjPhyEIE5ztsYU3JHVII
 #EXTINF:-1 tvg-id="rentv"tvg-logo="https://epg.iptvx.one/picons/rentv.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Рен ТВ HD
 	http://9e8d70c4.edmonst.net/iptv/2AYQXHZTLBQ9F794ZUVBKUUQ/2024/index.m3u8
 
