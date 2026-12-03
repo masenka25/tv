@@ -74,11 +74,11 @@ https://bl.rutube.ru/livestream/c5395b26d65d3461840b4c2f15c726b6/index.m3u8?s=rK
 
 #EXTINF:-1 tvg-id="yu"tvg-logo="https://epg.iptvx.one/picons/yu.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Ю ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
-https://edge02p.mediavitrina.ru/dash-livef5/yu/index.mpd?token=v2.ASV9ta_gyGteUqBiGkTNP9A_R6Dtwf8V3pFJjIDqIDc.6oRZfmXqpGMOXcfSVMaW3E1wQZrXy3aMRZLgj-v-S5Y.1796016991.3eb5c45b9e41b23de4d13a77eaa4ae6c
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=PGFgLrHhxUWBsq-r_8UApA&e=2096286854&scheme=https
 
 #EXTINF:-1 tvg-id="izvestia"tvg-logo="https://epg.iptvx.one/picons/izvestia.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Известия HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
-https://edge02d.mediavitrina.ru/dash-livef8/izvestia/index.mpd?token=v2.9w5_pib5tx5iqarOg_VyXpYpfHWlyGSmyP8EA5js6Hk.ysEq7bda-iNwALsVhFhRckLJpIXDqgXM_hSJ7TorkWk.1796017199.c3b059e6731414400e4764ae9c9fa436
+https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tnt-music"tvg-logo="https://epg.iptvx.one/picons/tnt-music.png"group-title="Общероссийские 🇷🇺":http-user-agent="",ТНТ Music HD
 https://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/mono.ts.m3u8?filter.tracks=v1v2v3v4v5a1
@@ -121,10 +121,13 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/YSSM7RW8HGUETY/102/index
 https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=JIJKbvLfTu35UB5aKdiy5Q&e=2095329178&scheme=https
 
 #EXTINF:-1 tvg-id="belarus1"tvg-logo="https://epg.iptvx.one/picons/belarus1hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla 5.0",Беларусь 1 HD
-https://edge35.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="belarus2"tvg-logo="https://epgx.net/picons/belarus2hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla 5.0",Беларусь 2 HD
+https://play2.datacenter.by/test/smil:belarus2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="belarus5"tvg-logo="https://epg.iptvx.one/picons/belarus5hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Беларусь 5 HD
-https://edge35.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/chunklist_b2660000_sleng.m3u8
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xOS8yMDIyIDExOjU1OjU3IEFNJmhhc2hfdmFsdWU9MHNhZjFiZEpIUGdSRGJWcnpDVjdBZz09JnZhbGlkbWludXRlcz0xMjA
 
 #EXTINF:-1 tvg-id="bridge-tv"tvg-logo="https://epg.iptvx.one/picons/bridge-tv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV
 https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-tv-hd/playlist.fmp4.m3u8?partnerID=OpenLink
