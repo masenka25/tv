@@ -127,8 +127,8 @@ https://play2.datacenter.by/test/smil:belarus2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="belarus5"tvg-logo="https://epg.iptvx.one/picons/belarus5hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Беларусь 5 HD
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xOS8yMDIyIDExOjU1OjU3IEFNJmhhc2hfdmFsdWU9MHNhZjFiZEpIUGdSRGJWcnpDVjdBZz09JnZhbGlkbWludXRlcz0xMjA
 
-##EXTINF:-1 tvg-id="bridge-tv"tvg-logo="https://epg.iptvx.one/picons/bridge-tv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV
-https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-tv-hd/playlist.fmp4.m3u8?partnerID=OpenLink
+"#EXTINF:-1 tvg-id="bridge-tv"tvg-logo="https://epg.iptvx.one/picons/bridge-tv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV
+https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-tv-hd/playlist.fmp4.m3u8?partnerID=OpenLink"
 
 ##EXTINF:-1 tvg-id="bridge-tv-ruxit"tvg-logo="https://epg.iptvx.one/picons/bridge-tv-ruxit.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Русский хит
 https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-rus-hit-hd/playlist.fmp4.m3u8?partnerID=OpenLink
