@@ -31,9 +31,9 @@ https://s17.federal.tv:8082/fed/karuseltv-hq.stream/playlist.m3u8?wmsAuthSign=c2
 #EXTVLCOPT:http-user-agent=	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=QNnstf9E4icohGo_Y7WFzw&e=2096539902&scheme=https
 
-#EXTINF:-1 tvg-id="tvcentr"tvg-logo="https://epg.iptvx.one/picons/tvcentr.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",ТВЦ HD
+#EXTINF:-1 tvg-id="tvcentr"tvg-logo="https://epg.iptvx.one/picons/tvcentr.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",ТВЦ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
-https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=TV_Center_HD.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NzE0NTk3NiwiaHdpZCI6IjI3YTQ3YTJhNWQzN2VjNzg3OWUwNmMyNjY3NDZiZDVlZTQyZTkyMmU4MTQyODk1ZjI2OTIxZDNjZTkyY2IzZDYiLCJsYXN0X3JlcV9kYXRlIjoxNzk2NTQxMTc2LCJzZXNzaW9uX2lkIjoiOGIxZDhiOWI4MjAyMWJjMGY1MDhiNjYzODBmNTM5N2EiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.7WySAQwBlJYgDg42RnNe4nUOcr77BqKN7_5rx8i7OVc
+http://31.131.141.195:8000/play/1100/index.m3u8
 
 #EXTINF:-1 tvg-id="rentv"tvg-logo="https://epg.iptvx.one/picons/rentv.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Рен ТВ HD
 https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NjkxODg3MSwiaHdpZCI6IjQ4ZDczMmJlZjJhMDYyYTMxOTRjZWE0MTgzNWFkOGVkODkxZWYxYTcwMDkwMzBlNzYwYWNjNjdiZjA2ZjcyNjEiLCJsYXN0X3JlcV9kYXRlIjoxNzk2MzE0MDcxLCJzZXNzaW9uX2lkIjoiYjUwOTZjZDBkYTAwODRlZDllMDBlNDhlMjY5MGExZjciLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.aj9SB1C_HE6R7CEO5dEJMxn0BKK-wF7c_xRQAapFFAY
