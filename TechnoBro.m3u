@@ -244,7 +244,7 @@ https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-klassika"tvg-logo="https://epg.iptvx.one/picons/smotrim-100-klassika.png"group-title="Пакет «СССР» ☭":http-user-agent="",Смотрим 100% Классика
 https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
 #EXTINF:-1 tvg-id="mosfilm"tvg-logo="http://epg.one/img/3357.png"group-title="Пакет «СССР» ☭":http-user-agent="",Мосфильм. Золотая коллекция HD
-http://5.hls.gd/ch336/mono.m3u8?token=1981mx.v2_KPzRw8Bs_GuMbLuko7PM6_GUBEH5V7nnTIVSCC8J6mLbC7t4diAanqGCaMiGrZcW82OVcPL_6w
+http://cdntv.online/high/6rkzpedbum/1095.m3u8
 #EXTINF:-1 tvg-id="nashe-nasledie" tvg-logo="https://epg.iptvx.one/picons/nashe-nasledie.png"group-title="Пакет «СССР» ☭":http-user-agent="",Наше Наследие HD
 http://0c8747d9.cbilant.com/iptv/9XUYL7D7KUUUUY/31934/index.m3u8
 #EXTINF:-1 tvg-id="nashe-lubimoe-hd"tvg-logo="http://epg.one/img/2509.png"group-title="Пакет «СССР» ☭":http-user-agent="",Любимое HD
@@ -258,29 +258,29 @@ http://ac5f81e9.krasnafhg.ru/iptv/9MSM7C9DAAU53WUVEM8CLGCG/11102/index.m3u8
 #EXTINF:-1 tvg-id="veles-sssr" tvg-logo="https://epg.iptvx.one/picons/veles-sssr.png"group-title="Пакет «СССР» ☭":http-user-agent="",VeleS СССР HD
 http://nd1kwicy.russtv.net/iptv/GR7E6CW6C7XSQL3R36FTRRWW/31643/index.m3u8
 #EXTINF:-1 tvg-id="retro-tv"tvg-logo="https://epg.iptvx.one/picons/retro-tv.png"group-title="Пакет «СССР» ☭":http-user-agent="",Ретро ТВ
-http://5.hls.gd/ch508/mono.m3u8?token=1981mx.v2_xALwvdz4_o-ss0s0mZbjYKOlDzcDyllvFvtVbXtVHp7AZZBHUGfUFmR-8dU-fW2abVHc6f1TkA
+http://cdntv.online/high/6rkzpedbum/513.m3u8
 #EXTINF:-1 tvg-id="sov-kinklass-hd"tvg-logo="https://epg.iptvx.one/picons/sov-kinklass-hd.png"group-title="Пакет «СССР» ☭":http-user-agent="",Советская киноклассика HD
 http://ac5f81e9.krasnafhg.ru/iptv/9MSM7C9DAAU53WUVEM8CLGCG/2146/index.m3u8
 #EXTINF:-1 tvg-id=""tvg-logo="https://iptv-play.ru/channels/all_icons/6831.png"group-title="Пакет «СССР» ☭":http-user-agent="",Назад в 90-e
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/11067/index.m3u8
 #EXTINF:-1 tvg-id="yosso-sovfilm" tvg-logo="https://epg.iptvx.one/picons/yosso-sovfilm.png"group-title="Пакет «СССР» ☭":http-user-agent="",YOSSO Советские фильмы HD
-http://5.hls.gd/ch1301/mono.m3u8?token=1981mx.v2_KnV5CcBYGGj86EfYGxlBY84nAIrMBtihv2sACtYbk4IO1OSPFv1-EXSffk7-qI7LemwWnZdD2NY
+http://50c5c2f7.kazmazpaz.org/iptv/C2ZD74USHVQ9BE/14175/index.m3u8
 #EXTINF:-1 tvg-id="vf-filmy-sssr"tvg-logo="https://epg.iptvx.one/picons/vf-filmy-sssr.png"group-title="Пакет «СССР» ☭":http-user-agent="",VF Фильмы СССР HD
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/10085/index.m3u8
 #EXTINF:-1 tvg-id="vf-multfilmy-sssr"tvg-logo="https://epg.iptvx.one/picons/vf-multfilmy-sssr.png"group-title="Пакет «СССР» ☭":http-user-agent="",VF Мультфильмы СССР
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DDW9HTKX2X2QPM/10086/index.m3u8
 #EXTINF:-1 tvg-id="minimax-ussr-1941-1945"tvg-logo="https://epg.iptvx.one/picons/minimax-ussr-1941-1945.png"group-title="Пакет «СССР» ☭":http-user-agent="",MM USSR 1941-1945 HD
-http://5.hls.gd/ch1223/mono.m3u8?token=1981mx.v2_Y-2oC97Td9NZ7pYgxbZPQr5jqDrz9Y9FmQB5wjngY52jX3xJYeef3ncVQVSIvbRd2S1_oRy2U_Q
+http://50c5c2f7.kazmazpaz.org/iptv/53SN9A7HGA7BV8/13018/index.m3u8
 #EXTINF:-1 tvg-id="minimax-ussr-komedija"tvg-logo="https://epg.iptvx.one/picons/minimax-ussr-komedija.png"group-title="Пакет «СССР» ☭":http-user-agent="",MM USSR Комедия HD
-http://5.hls.gd/ch1224/mono.m3u8?token=1981mx.v2_G0VpwKEPE3pdSdwbyi9VkljkXw0sb7XQbXtBLgPG96T5zi0zXQWhUO-J0q__Tzy9eAAG1h7bl8M
+http://28ee3a6f.kablakaka.ru/iptv/9FVBWENB9GGB326YAVUDTBMB/13019/index.m3u8
 #EXTINF:-1 tvg-id="minimax-ussr-detektiv"tvg-logo="https://epg.iptvx.one/picons/minimax-ussr-detektiv.png"group-title="Пакет «СССР» ☭":http-user-agent="",MM USSR Детектив HD
-http://5.hls.gd/ch1273/mono.m3u8?token=1981mx.v2_OLl7IsXFk4stdvS9yuMnJsMSUMfYr6VpF9fXzttoZk85KnLPDyE7jTJJCXGBsJWyPEmQwGrRKS4
+http://p4vaw5rm.lunexas.top/iptv/NM9NBFRUG2TSA22VF8B9M8N2/13096/index.m3u8
 #EXTINF:-1 tvg-id="minimax-ussr-prikluchenija"tvg-logo="https://epg.iptvx.one/picons/minimax-ussr-prikluchenija.png"group-title="Пакет «СССР» ☭":http-user-agent="",MM USSR Приключения HD
-http://5.hls.gd/ch1269/mono.m3u8?token=1981mx.v2_S6x9VTCoN_z7AECTk7Aa77qxw2yGxyS07MmP4PL4almSyG2nk686brNrsa-p4WDeA4ZHJPIepYk
+http://a3353a76.amazzin.pw/iptv/HP8CP9YG92Z9DM/13060/index.m3u8
 #EXTINF:-1 tvg-id="minimax-ussr-fantastika"tvg-logo="https://epg.iptvx.one/picons/minimax-ussr-fantastika.png"group-title="Пакет «СССР» ☭":http-user-agent="",MM USSR Драма HD
-http://5.hls.gd/ch1227/mono.m3u8?token=1981mx.v2_zO_HF0X5QnowSBXKXo5ACMTHaBwzDxjOjtkmB9s0h1b4Y7c0EcFwEVt6dW1-Y-4lSPQYRUFfOWY
+http://50c5c2f7.kazmazpaz.org/iptv/C2ZD74USHVQ9BE/13022/index.m3u8
 #EXTINF:-1 tvg-id="minimax-ussr-skazki"tvg-logo="https://epg.iptvx.one/picons/minimax-ussr-skazki.png"group-title="Пакет «СССР» ☭":http-user-agent="",MM USSR Сказки HD
-http://5.hls.gd/ch1226/mono.m3u8?token=1981mx.v2_9osC9txgxoPxfXgSll9N86-L20_uNNUjfQTDdcFKWLgbWHDrpb8wUXiqrnThQf-tXBQyTEu0oEA
+http://4b74cc2e.megogo.xyz/iptv/KSA9NQPG94YUMQ/13021/index.m3u8
 #EXTINF:-1 tvg-id="minimax-mult"tvg-logo="https://epg.iptvx.one/picons/minimax-mult.png"group-title="Пакет «СССР» ☭":http-user-agent="",MM USSR Мультфильм HD
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DDW9HTKX2X2QPM/13020/index.m3u8
 #EXTINF:-1 tvg-id="box-sssr-4k"tvg-logo="https://epg.iptvx.one/picons/box-sssr-4k.png"group-title="Пакет «СССР» ☭":http-user-agent="",BOX СССР 4K
