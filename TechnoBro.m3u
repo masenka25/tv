@@ -24,7 +24,7 @@ https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 
 #EXTINF:-1 tvg-id="karusel"tvg-logo="https://epg.iptvx.one/picons/karusel.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Карусель HD
-https://s17.federal.tv:8082/fed/karuseltv-hq.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDY6NTY6MjYgQU0maGFzaF92YWx1ZT01YjRLK1NhSUQzKzV2dEFHTjA3dkhnPT0mdmFsaWRtaW51dGVzPTIwMA==
+http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/20012/index.m3u8
 
 #EXTINF:-1 tvg-id="otr"tvg-logo="https://epg.iptvx.one/picons/otr.png"group-title="Общероссийские 🇷🇺":http-user-agent="	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36",ОТР HD
 #EXTVLCOPT:http-user-agent=	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
