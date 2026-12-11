@@ -13,8 +13,8 @@ https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=Cm
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=ni9QQuZPK0yQpEhVSfRIfQ&e=2095344094&scheme=https
 
-#EXTINF:-1 tvg-id="5kanal-ru"tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0",Пятый Канал HD
-https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NzU3MTMzNywiaHdpZCI6ImJlNThmZWQ2YWVmMzlhZmUxODk1MGZkY2NlYmVhYjUyM2U1MzFmZDM2NGRkMWY5ZmJhNWJmYmFlODcwZGVmMjQiLCJsYXN0X3JlcV9kYXRlIjoxNzk2OTY2NTM3LCJzZXNzaW9uX2lkIjoiZGNhZjQ4Y2E3OTIwMTFlNWY0MTBhM2MxYzUzOTEyY2EiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.quNYW6zkIqTCFR0RkQoU-BlGQmtRy4fkKtULVMt-cv0
+#EXTINF:-1 tvg-id="5kanal-ru"tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36",Пятый Канал HD
+  https://nea-live-mirror-06.ottgoods.ru/live/live/5_kanal/hls_enc/5_kanal-avc1_6000000=10004.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDIwMjg0NSIsImV4cCI6MTc5NzU3NTIzNiwiaHdpZCI6ImJlNThmZWQ2YWVmMzlhZmUxODk1MGZkY2NlYmVhYjUyM2U1MzFmZDM2NGRkMWY5ZmJhNWJmYmFlODcwZGVmMjQiLCJsYXN0X3JlcV9kYXRlIjoxNzk2OTcwNDM2LCJzZXNzaW9uX2lkIjoiMzAxYjgxMGNhZWMyZmRmMzI0NzA1MWQwMTE1Y2UyMWQiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.nnQKKeW7ZNt-YxlSCrWlhm6ZJ4Wb8W08nIJw6VOFTB0
 
 #EXTINF:-1 tvg-id="kultura"tvg-logo="https://epg.iptvx.one/picons/kultura.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Россия К HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
