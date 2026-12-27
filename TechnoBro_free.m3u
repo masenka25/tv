@@ -113,7 +113,7 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
 
 #EXTINF:-1 tvg-id="tnt4"tvg-logo="https://epg.iptvx.one/picons/tnt4.png"group-title="Общероссийские 🇷🇺":http-user-agent="",ТНТ4 HD
-https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=r5Lt2GimWrmTnJhGezF7Xg&e=2098296512&scheme=https
+https://bl.rutube.ru/livestream/d72234353cf2e311006751e355fbc245/index.m3u8?s=0Tdda3HjKTItKj1XasYzRw&e=2098352757&scheme=https
 
 EXTINF:-1 tvg-id="bridge-tv"tvg-logo="https://epg.iptvx.one/picons/bridge-tv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV
 https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-tv-hd/playlist.fmp4.m3u8?partnerID=OpenLink
