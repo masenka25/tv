@@ -114,7 +114,7 @@ https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
 
 #EXTINF:-1 tvg-id="tnt4"tvg-logo="https://epg.iptvx.one/picons/tnt4.png"group-title="Общероссийские 🇷🇺":http-user-agent="",ТНТ4 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
-https://salam-smr-ttk-d96.rtbcdn.ru/dive/river-3-358.rtbcdn.ru/U0Z5uwlepwJdLvZ9Xbgquw/stream/genetta-421.ntv.rutube.ru/ON3eS3-FwIazeRwoIswQBg/1798966395/c801a7087e29a097192d74c270fbc6c1/1080p_stream.m3u8
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=r5Lt2GimWrmTnJhGezF7Xg&e=2098296512&scheme=https
 
 EXTINF:-1 tvg-id="bridge-tv"tvg-logo="https://epg.iptvx.one/picons/bridge-tv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV
 https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-tv-hd/playlist.fmp4.m3u8?partnerID=OpenLink
